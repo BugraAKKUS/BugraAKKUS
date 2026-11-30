@@ -1,7 +1,7 @@
 # 💫 About Me
 ### Hi, I'm Buğra! 👋
 
-- 🎓 Statistics Student at METU
+- 🎓 Statistics Graduate, METU
 - 🔭 Interested in **Data Science, Machine Learning, AI, and Data Engineering**
 - 💻 Python, SQL, R | Building predictive models & visualization
 
